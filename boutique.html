@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Boutique | MODO$STORE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">MODO<span>$</span>STORE</div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="products">
+  <h2>Boutique</h2>
+
+  <div class="filters">
+    <button onclick="filter('all')">Tous</button>
+    <button onclick="filter('homme')">Homme</button>
+    <button onclick="filter('femme')">Femme</button>
+  </div>
+
+  <div class="product-grid">
+
+    <div class="product-card homme">
+      <img src="images/products/h1.jpg">
+      <h4>T-shirt Noir</h4>
+      <p>120 DH</p>
+      <button onclick="openPopup('T-shirt Noir')">Commander</button>
+    </div>
+
+    <div class="product-card femme">
+      <img src="images/products/f1.jpg">
+      <h4>Robe Élégante</h4>
+      <p>180 DH</p>
+      <button onclick="openPopup('Robe Élégante')">Commander</button>
+    </div>
+
+  </div>
+</section>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h3 id="popup-product"></h3>
+
+    <label>Taille</label>
+    <select id="taille">
+      <option>S</option>
+      <option>M</option>
+      <option>L</option>
+      <option>XL</option>
+    </select>
+
+    <label>Couleur</label>
+    <select id="couleur">
+      <option>Noir</option>
+      <option>Blanc</option>
+      <option>Rouge</option>
+      <option>Bleu</option>
+    </select>
+
+    <button onclick="sendWhatsApp()">Commander sur WhatsApp</button>
+    <button onclick="closePopup()">Fermer</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
